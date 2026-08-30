@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000001004 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001002 /* AppState.swift */; };
+		000000000000000000001006 /* StaffTrainingAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001005 /* StaffTrainingAppApp.swift */; };
+		000000000000000000001009 /* AppNotification.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001007 /* AppNotification.swift */; };
+		00000000000000000000100B /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000100A /* Course.swift */; };
+		00000000000000000000100D /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000100C /* Progress.swift */; };
+		00000000000000000000100F /* Quiz.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000100E /* Quiz.swift */; };
+		000000000000000000001011 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001010 /* User.swift */; };
+		000000000000000000001014 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001012 /* AuthService.swift */; };
+		000000000000000000001016 /* CourseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001015 /* CourseService.swift */; };
+		000000000000000000001018 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001017 /* MockData.swift */; };
+		00000000000000000000101A /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001019 /* ProgressStore.swift */; };
+		00000000000000000000101C /* QuizService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000101B /* QuizService.swift */; };
+		000000000000000000001020 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000101D /* LoginView.swift */; };
+		000000000000000000001023 /* CertificateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001021 /* CertificateView.swift */; };
+		000000000000000000001026 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001024 /* SharedComponents.swift */; };
+		000000000000000000001028 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001027 /* Theme.swift */; };
+		00000000000000000000102B /* ContentPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001029 /* ContentPlayerView.swift */; };
+		00000000000000000000102D /* CourseCatalogueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000102C /* CourseCatalogueView.swift */; };
+		00000000000000000000102F /* CourseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000102E /* CourseDetailView.swift */; };
+		000000000000000000001032 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001030 /* DashboardView.swift */; };
+		000000000000000000001034 /* NotificationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001033 /* NotificationsView.swift */; };
+		000000000000000000001037 /* ManagerDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001035 /* ManagerDashboardView.swift */; };
+		00000000000000000000103A /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001038 /* ProfileView.swift */; };
+		00000000000000000000103D /* QuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000103B /* QuizView.swift */; };
+		000000000000000000001040 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000103E /* MainTabView.swift */; };
+		000000000000000000001042 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001041 /* RootView.swift */; };
+		000000000000000000001044 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000001043 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000001002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppState.swift"; sourceTree = "<group>"; };
+		000000000000000000001005 /* StaffTrainingAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StaffTrainingAppApp.swift"; sourceTree = "<group>"; };
+		000000000000000000001007 /* AppNotification.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppNotification.swift"; sourceTree = "<group>"; };
+		00000000000000000000100A /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Course.swift"; sourceTree = "<group>"; };
+		00000000000000000000100C /* Progress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Progress.swift"; sourceTree = "<group>"; };
+		00000000000000000000100E /* Quiz.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Quiz.swift"; sourceTree = "<group>"; };
+		000000000000000000001010 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User.swift"; sourceTree = "<group>"; };
+		000000000000000000001012 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthService.swift"; sourceTree = "<group>"; };
+		000000000000000000001015 /* CourseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CourseService.swift"; sourceTree = "<group>"; };
+		000000000000000000001017 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MockData.swift"; sourceTree = "<group>"; };
+		000000000000000000001019 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressStore.swift"; sourceTree = "<group>"; };
+		00000000000000000000101B /* QuizService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuizService.swift"; sourceTree = "<group>"; };
+		00000000000000000000101D /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginView.swift"; sourceTree = "<group>"; };
+		000000000000000000001021 /* CertificateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CertificateView.swift"; sourceTree = "<group>"; };
+		000000000000000000001024 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SharedComponents.swift"; sourceTree = "<group>"; };
+		000000000000000000001027 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Theme.swift"; sourceTree = "<group>"; };
+		000000000000000000001029 /* ContentPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentPlayerView.swift"; sourceTree = "<group>"; };
+		00000000000000000000102C /* CourseCatalogueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CourseCatalogueView.swift"; sourceTree = "<group>"; };
+		00000000000000000000102E /* CourseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CourseDetailView.swift"; sourceTree = "<group>"; };
+		000000000000000000001030 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		000000000000000000001033 /* NotificationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationsView.swift"; sourceTree = "<group>"; };
+		000000000000000000001035 /* ManagerDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ManagerDashboardView.swift"; sourceTree = "<group>"; };
+		000000000000000000001038 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		00000000000000000000103B /* QuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuizView.swift"; sourceTree = "<group>"; };
+		00000000000000000000103E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView.swift"; sourceTree = "<group>"; };
+		000000000000000000001041 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		000000000000000000001043 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		000000000000000000001045 /* StaffTrainingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "StaffTrainingApp.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000001051 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000001052 /* Project root */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001001 /* StaffTrainingApp */,
+				000000000000000000001046 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		00000000000000000000103F /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000103E /* MainTabView.swift */,
+				000000000000000000001041 /* RootView.swift */,
+			);
+			path = "Root";
+			sourceTree = "<group>";
+		};
+		00000000000000000000103C /* Quiz */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000103B /* QuizView.swift */,
+			);
+			path = "Quiz";
+			sourceTree = "<group>";
+		};
+		000000000000000000001039 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001038 /* ProfileView.swift */,
+			);
+			path = "Profile";
+			sourceTree = "<group>";
+		};
+		000000000000000000001036 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001035 /* ManagerDashboardView.swift */,
+			);
+			path = "Manager";
+			sourceTree = "<group>";
+		};
+		000000000000000000001031 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001030 /* DashboardView.swift */,
+				000000000000000000001033 /* NotificationsView.swift */,
+			);
+			path = "Dashboard";
+			sourceTree = "<group>";
+		};
+		00000000000000000000102A /* Courses */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001029 /* ContentPlayerView.swift */,
+				00000000000000000000102C /* CourseCatalogueView.swift */,
+				00000000000000000000102E /* CourseDetailView.swift */,
+			);
+			path = "Courses";
+			sourceTree = "<group>";
+		};
+		000000000000000000001025 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001024 /* SharedComponents.swift */,
+				000000000000000000001027 /* Theme.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		000000000000000000001022 /* Certificate */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001021 /* CertificateView.swift */,
+			);
+			path = "Certificate";
+			sourceTree = "<group>";
+		};
+		00000000000000000000101E /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000101D /* LoginView.swift */,
+			);
+			path = "Auth";
+			sourceTree = "<group>";
+		};
+		00000000000000000000101F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000101E /* Auth */,
+				000000000000000000001022 /* Certificate */,
+				000000000000000000001025 /* Components */,
+				00000000000000000000102A /* Courses */,
+				000000000000000000001031 /* Dashboard */,
+				000000000000000000001036 /* Manager */,
+				000000000000000000001039 /* Profile */,
+				00000000000000000000103C /* Quiz */,
+				00000000000000000000103F /* Root */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		000000000000000000001013 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001012 /* AuthService.swift */,
+				000000000000000000001015 /* CourseService.swift */,
+				000000000000000000001017 /* MockData.swift */,
+				000000000000000000001019 /* ProgressStore.swift */,
+				00000000000000000000101B /* QuizService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		000000000000000000001008 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001007 /* AppNotification.swift */,
+				00000000000000000000100A /* Course.swift */,
+				00000000000000000000100C /* Progress.swift */,
+				00000000000000000000100E /* Quiz.swift */,
+				000000000000000000001010 /* User.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		000000000000000000001003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001002 /* AppState.swift */,
+				000000000000000000001005 /* StaffTrainingAppApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		000000000000000000001001 /* StaffTrainingApp */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001003 /* App */,
+				000000000000000000001043 /* Assets.xcassets */,
+				000000000000000000001008 /* Models */,
+				000000000000000000001013 /* Services */,
+				00000000000000000000101F /* Views */,
+			);
+			name = "StaffTrainingApp";
+			path = "StaffTrainingApp";
+			sourceTree = "<group>";
+		};
+		000000000000000000001046 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000001045 /* StaffTrainingApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000001048 /* StaffTrainingApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000001049 /* Build configuration list for PBXNativeTarget "StaffTrainingApp" */;
+			buildPhases = (
+				00000000000000000000104F /* Sources */,
+				000000000000000000001051 /* Frameworks */,
+				000000000000000000001050 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StaffTrainingApp;
+			productName = StaffTrainingApp;
+			productReference = 000000000000000000001045 /* StaffTrainingApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000001047 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					000000000000000000001048 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 00000000000000000000104A /* Build configuration list for PBXProject "StaffTrainingApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000001052;
+			productRefGroup = 000000000000000000001046 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000001048 /* StaffTrainingApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000001050 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000001044 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000104F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000001004 /* AppState.swift in Sources */,
+				000000000000000000001006 /* StaffTrainingAppApp.swift in Sources */,
+				000000000000000000001009 /* AppNotification.swift in Sources */,
+				00000000000000000000100B /* Course.swift in Sources */,
+				00000000000000000000100D /* Progress.swift in Sources */,
+				00000000000000000000100F /* Quiz.swift in Sources */,
+				000000000000000000001011 /* User.swift in Sources */,
+				000000000000000000001014 /* AuthService.swift in Sources */,
+				000000000000000000001016 /* CourseService.swift in Sources */,
+				000000000000000000001018 /* MockData.swift in Sources */,
+				00000000000000000000101A /* ProgressStore.swift in Sources */,
+				00000000000000000000101C /* QuizService.swift in Sources */,
+				000000000000000000001020 /* LoginView.swift in Sources */,
+				000000000000000000001023 /* CertificateView.swift in Sources */,
+				000000000000000000001026 /* SharedComponents.swift in Sources */,
+				000000000000000000001028 /* Theme.swift in Sources */,
+				00000000000000000000102B /* ContentPlayerView.swift in Sources */,
+				00000000000000000000102D /* CourseCatalogueView.swift in Sources */,
+				00000000000000000000102F /* CourseDetailView.swift in Sources */,
+				000000000000000000001032 /* DashboardView.swift in Sources */,
+				000000000000000000001034 /* NotificationsView.swift in Sources */,
+				000000000000000000001037 /* ManagerDashboardView.swift in Sources */,
+				00000000000000000000103A /* ProfileView.swift in Sources */,
+				00000000000000000000103D /* QuizView.swift in Sources */,
+				000000000000000000001040 /* MainTabView.swift in Sources */,
+				000000000000000000001042 /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000104D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		00000000000000000000104E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000104B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_CFBundleDisplayName = "Staff Training";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = co.nz.ljelectrical.stafftraining;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		00000000000000000000104C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_CFBundleDisplayName = "Staff Training";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = co.nz.ljelectrical.stafftraining;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000104A /* Build configuration list for PBXProject "StaffTrainingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000104D /* Debug */,
+				00000000000000000000104E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000001049 /* Build configuration list for PBXNativeTarget "StaffTrainingApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000104B /* Debug */,
+				00000000000000000000104C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000001047 /* Project object */;
+}
